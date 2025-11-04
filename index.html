@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simplista Autobot Demo</title>
+    <link rel="stylesheet" href="chatbot.css" />
+  </head>
+  <body>
+<div style="display:flex;align-items:center;justify-content:center;text-align:center;">
+<h1 style="margin:0;">Welcome to</h1>
+<img src="images/logo.png" alt="Simplista Logo" style="width:160px;height:auto;vertical-align:middle;" />
+</div>
+    <!-- Floating Chat Icon -->
+    <div id="chat-icon">💬</div>
+
+    <!-- Chat Popup -->
+    <div id="chat-popup">
+      <div class="chat-header">
+        <span>Simplista Assistant 🤖</span>
+        <button id="close-btn">×</button>
+      </div>
+
+      <div id="chat-body"></div>
+      <div id="question-buttons" class="question-area"></div>
+    </div>
+
+    <script src="qaLibrary.js"></script>
+    <script src="chatbot.js"></script>
+  </body>
+</html>
